@@ -1,0 +1,6 @@
+=== EC2 System Report ===
+Timestamp (UTC): 2026-12-09T15:20:11.477331+00:00
+EC2 Instance ID: ip-172-31-33-244
+Hostname:        ip-172-31-33-244
+OS / Kernel:     Linux 7.0.0-1006-aws
+Architecture:    x86_64
