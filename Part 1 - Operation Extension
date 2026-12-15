@@ -1,0 +1,7 @@
+function run_lua_batch()
+    print("[Lua Script] Calling Python library functions...")
+    local s = py_add(8, 4)
+    local d = py_subtract(20, 7)
+    local p = py_product(6, 5)
+    return s + d + p
+end
